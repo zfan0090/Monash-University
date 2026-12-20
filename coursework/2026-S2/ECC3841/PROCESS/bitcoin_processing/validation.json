@@ -1,0 +1,15 @@
+{
+  "input_sha256": "76bd9d8f1d3ff9a1813d9fc8e6902a0ee4d0a2f8c1003842dbc9ec79149ab60c",
+  "rows": 35592,
+  "nodes": 5881,
+  "main_rows": 11408,
+  "main_raters": 1566,
+  "main_targets": 1505,
+  "disagreement_share": 0.9219845722300141,
+  "main_negative_share": 0.10220897615708274,
+  "same_timestamp_extra_rows": 0,
+  "independent_history_checks": 102,
+  "date_start": "2010-11-08 18:45:11",
+  "date_end": "2016-01-25 01:12:03",
+  "regression_status": "Not estimated; R script supplied separately"
+}

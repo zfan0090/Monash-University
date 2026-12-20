@@ -1,0 +1,24 @@
+variable,role,English definition
+source,ID,Rater ID
+target,ID,Target ID
+rating,Y,Current observed rating
+timestamp,Time,"Original Unix seconds, fractional precision"
+input_row,Audit,Original 1-based row
+event_id,Audit,Chronological event ID
+date_utc,Time,UTC display rounded down to seconds
+month,FE,UTC calendar month
+local_mean,X,Mean prior target rating by sources positively rated by current rater
+outside_mean,X,Mean prior target rating from disjoint outside sources
+disagreement,Main X,Local minus outside mean
+n_local,Control,Number of local prior raters
+n_outside,Control,Number of outside prior raters
+prior_in_count,Control,Target prior received count; redundant with local plus outside count
+prior_out_count,Control,Rater prior sent count
+prior_neg_share,Control,Fraction negative among target prior ratings
+prior_given_mean,Control,Mean of rater prior sent ratings
+reverse_exists,Control,Prior reverse-edge indicator
+reverse_rating,Control,Prior reverse rating; zero placeholder if absent
+local_weighted_mean,Extension,Local mean weighted by prior positive r_ik
+weighted_disagreement,Extension,Weighted local minus outside mean
+negative,Alternative Y,Current negative-rating indicator
+main_sample,Filter,Both source groups observed
